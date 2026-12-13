@@ -1,0 +1,7 @@
+build32/
+build64/
+# dist\ is assembled by build.ps1 (DLLs + copies of installer\)
+dist/
+# release\ is built by build-installer.ps1; attach the exe to a GitHub Release instead of committing it
+release/
+*.old
