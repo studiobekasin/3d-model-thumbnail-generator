@@ -171,4 +171,6 @@ Requirements: Visual Studio 2022 (C++ desktop workload) and CMake.
 
 ## License
 
-No license has been chosen for this project's code yet.
+MIT License, see [LICENSE](LICENSE): free to use, change and share, also commercially, as long as the copyright
+notice and the license text stay with every copy. `src/earcut.h` is a port of
+[mapbox/earcut](https://github.com/mapbox/earcut) and keeps its ISC license notice.
